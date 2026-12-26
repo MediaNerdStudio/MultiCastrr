@@ -1,0 +1,12 @@
+{
+  "name": "multicastrr",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Native Windows multi-source Icecast encoder",
+  "scripts": {
+    "build": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build.ps1",
+    "test": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build.ps1 -Test",
+    "package": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build.ps1 -Test -Package",
+    "start": "build-msvc\\Release\\MultiCastrr.exe"
+  }
+}
